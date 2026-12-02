@@ -1,0 +1,21 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ลงทะเบียนกิจกรรม | EVENTORA</title><link rel="stylesheet" href="style.css"></head><body>
+<nav class="nav">
+  <a class="logo" href="index.html">EVENTORA</a>
+  <div class="navlinks">
+    <a href="index.html">หน้าแรก</a>
+    <a href="events.html">กิจกรรม</a>
+    <a href="calendar.html">ปฏิทิน</a>
+    <a href="news.html">ข่าวสาร</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">เกี่ยวกับเรา</a>
+    <a class="btn small" href="register.html">ลงทะเบียน</a>
+  </div>
+  <button class="menu" onclick="toggleMenu()">☰</button>
+</nav>
+<section class="banner"><h1>ลงทะเบียนกิจกรรม</h1><p>กรอกข้อมูลเพื่อยืนยันสิทธิ์เข้าร่วม</p></section><main class="container"><div class="panel form"><form onsubmit="registerEvent(event)"><label>ชื่อ - นามสกุล</label><input id="name" required placeholder="กรอกชื่อของคุณ"><label>อีเมล</label><input id="email" type="email" required placeholder="example@email.com"><label>เบอร์โทรศัพท์</label><input required placeholder="08xxxxxxxx"><label>เลือกกิจกรรม</label><select><option>Creative Design Workshop</option><option>E-Sport Tournament</option><option>Music Night 2026</option></select><label>ประเภทผู้สมัคร</label><select><option>นักเรียน</option><option>นักศึกษา</option><option>บุคคลทั่วไป</option></select><label><input type="checkbox" required style="width:auto"> ยอมรับเงื่อนไขการลงทะเบียน</label><br><button class="btn" type="submit">ยืนยันการลงทะเบียน</button></form><div id="regResult"></div></div></main>
+<footer>
+  <div><strong>EVENTORA</strong><p>ศูนย์รวมกิจกรรมและการลงทะเบียน</p></div>
+  <div><p><a href="about.html">เกี่ยวกับเรา</a> · <a href="contact.html">ติดต่อเรา</a> · <a href="status.html">ตรวจสอบสถานะ</a></p></div>
+  <div><p>© 2026 EVENTORA</p></div>
+</footer>
+<script src="script.js"></script></body></html>
